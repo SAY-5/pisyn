@@ -10,7 +10,7 @@ env:
 jobs:
     lint-go:
         container:
-            image: golangci/golangci-lint:v2.11.3-alpine
+            image: golangci/golangci-lint:v2.11.4-alpine
             options: --entrypoint ""
         continue-on-error: true
         if: ${{ github.event.pull_request.number }}
